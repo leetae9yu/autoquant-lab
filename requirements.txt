@@ -1,0 +1,12 @@
+pandas
+numpy
+requests
+pandas-datareader
+yfinance
+python-dotenv
+wrds
+openpyxl
+pyarrow
+lightgbm
+scikit-learn
+streamlit
